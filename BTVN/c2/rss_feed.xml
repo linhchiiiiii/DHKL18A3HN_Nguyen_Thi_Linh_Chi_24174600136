@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Hindustan Times - Top News</title>
+    <link>https://www.hindustantimes.com/</link>
+    <description>Top news from Hindustan Times</description>
+    <item>
+      <title>World leaders meet at UN summit</title>
+      <link>https://www.hindustantimes.com/news1</link>
+      <pubDate>Sun, 10 Nov 2025 12:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Stock markets rally on good news</title>
+      <link>https://www.hindustantimes.com/news2</link>
+      <pubDate>Sun, 10 Nov 2025 11:30:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Climate change talks continue</title>
+      <link>https://www.hindustantimes.com/news3</link>
+      <pubDate>Sun, 10 Nov 2025 11:00:00 GMT</pubDate>
+    </item>
+    ...
+  </channel>
+</rss>
